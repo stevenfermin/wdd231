@@ -105,7 +105,7 @@ const displayLocations = (locations) => {
         daysOpen.classList = "days";
 
         const dialBtn = document.createElement("button");
-        dialBtn.classList = "dialbtn";
+        dialBtn.classList = "dialBtn";
         dialBtn.id = location.name;
         dialBtn.textContent = "Show more";
 

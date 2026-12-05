@@ -276,6 +276,7 @@
     .locationDial {
         margin: auto;
         background-color: var(--third-main-color);
+        border-radius: 20px;
     }
 
     .dialHead {
@@ -297,6 +298,19 @@
 
     .dialInfo span {
         font-size: 1.3rem;
+    }
+
+    .dialBtn {
+        background-color: var(--fourth-main-color);
+        padding: 0.5rem 1rem;
+        font-size: 1.1rem;
+        border-radius: 10px;
+        border: 1px solid var(--secondary-color);
+    }
+
+    .dialBtn:hover {
+        background-color: var(--third-main-color);
+        font-weight: 700;
     }
 
 }
