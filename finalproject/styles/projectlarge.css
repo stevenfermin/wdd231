@@ -217,6 +217,12 @@
     }
 
     /*LOCATION PAGE*/
+
+    .h2location {
+        font-size: 3rem;
+        text-align: center;
+    }
+
     .locations {
         display: flex;
         flex-direction: column;
