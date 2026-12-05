@@ -115,8 +115,9 @@
         color: var(--font-main-color);
     }
     /*****APPOINTMENT*****/
-    main h1 {
+    main h2 {
         text-align: center;
+        font-size: 1.7rem;
     }
     .appointment {
         width: 500px;
