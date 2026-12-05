@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Health</title>
+    <link rel="shortcut icon" href="images/directorio.svg" type="image/x-icon">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/projectsmall.css">
+    <link rel="stylesheet" href="styles/projectmedium.css">
+    <link rel="stylesheet" href="styles/projectlarge.css">
+
+    <script src="scripts/project.js" type="module"></script>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;700&display=swap">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <img src="images/directorio-nav.svg" alt="">
+            <h1>Booking Health | Home</h1>
+            <ul>
+                <li class="link"><a href="index.html">Home</a></li>
+                <li class="link"><a href="appointment.html">Appointment</a></li>
+                <li class="link"><a href="locations.html">Locations</a></li>
+            </ul>
+        </nav>
+    </header>
+<body>
+    <main>
+        <h1>Appointment</h1>
+        <form action="thankyou.html" class="appointment">
+            <fieldset>
+                <legend>Personal information:</legend>
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="number" name="phone" id="phone" required>
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email">
+
+                <label for="location">Which state do you live?</label>
+                <select name="location" id="location">
+                    <option value="" selected disabled>--Please select--</option>
+                    <option value="vancouver">Vancouver</option>
+                    <option value="oregon">Oregon</option>
+                    <option value="massachussets">Massachussets</option>
+                    <option value="utah">Utah</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>Health information:</legend>
+                <label for="height">Heigh:</label>
+                <input type="text" name="height" id="height" required>
+
+                <label for="weight">Weight:</label>
+                <input type="text" name="weight" id="weight" required>
+
+                <p>Have you done a surgery before:</p>
+                <label for="no"><input type="radio" name="surgery" id="no" required>No</label>
+                <label for="nes"><input type="radio" name="surgery" id="yes" required>Yes</label>
+            </fieldset>
+            <button type="submit">Send request</button>
+        </form>
+    </main>
+    <footer>
+        <p id="signature"></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

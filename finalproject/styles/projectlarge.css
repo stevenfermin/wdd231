@@ -1,4 +1,5 @@
 @media (min-width: 1024px) {
+    /*****HOME*****/
     .nav {
         display: grid;
         grid-template-columns: 50px auto auto;
@@ -80,13 +81,18 @@
         color: var(--font-main-color);
         margin: 1rem;
         border-radius: 25px;
-        padding: 0.3rem;
+        padding: 0.5rem;
     }
 
     .content h2 {
         border-bottom: 1px solid var(--font-main-color);
         font-weight: 900;
         font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .content img {
+        width: 400px;
     }
 
     .content p {
@@ -94,7 +100,9 @@
         font-size: 1.2rem;
     }
 
-    .content button {
+    .content a {
+        color: var(--secondary-color);
+        text-decoration: none;
         background-color: var(--font-main-color);
         border-radius: 25px;
         border: none;
@@ -102,9 +110,193 @@
         font-size: 1.3rem;
     }
 
-    .content button:hover {
+    .content a:hover {
         background-color: var(--secondary-color);
         color: var(--font-main-color);
     }
-    
+    /*****APPOINTMENT*****/
+    main h1 {
+        text-align: center;
+    }
+    .appointment {
+        width: 500px;
+        margin: 2rem auto;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        font-size: 1.2rem;
+    }
+
+    .appointment fieldset {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+        border-radius: 15px;
+        gap: 0.5rem;
+    }
+
+    .appointment legend {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .appointment input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select {
+        width: 300px;
+        height: 25px;
+        border-radius: 5px;
+        padding: 0 0.2rem;
+        border: 1px solid;
+    }
+
+    .appointment input:required {
+        border-left: 5px solid var(--required-invalid);
+    }
+
+    .appointment input:required:valid {
+        border-left: 5px solid var(--required-valid);
+    }
+
+    .appointment button {
+        border: none;
+        background-color: var(--main-color);
+        color: var(--font-main-color);
+        padding: 0.2rem;
+        border-radius: 25px;
+        font-size: 1.5rem;
+    }
+
+    .appointment button:hover, .filter button:hover {
+        background-color: var(--font-main-color);
+        color: var(--main-color);
+        border: 1px solid var(--main-color);
+    }
+
+    .appt-h1{
+        text-align: center;
+    }
+
+    .return {
+        margin: 1rem;
+    }
+
+    .return a {
+        text-decoration: none;
+        background-color: var(--main-color);
+        color: var(--font-main-color);
+        border-radius: 15px;
+        padding: 0.5rem;
+        font-size: 1.5rem;
+    }
+
+    .appt-info {
+        display: flex;
+        flex-direction: column;
+    }
+    .thanks {
+        display: flex;
+        flex-direction: column;
+        width: 25rem;
+        margin: 1rem auto;
+        gap: 1rem;
+        background-color: var(--main-color);
+        padding: 1rem;
+        border-radius: 15px;
+        border: 3px solid var(--required-invalid);
+    }
+
+    .thanks h2 {
+        color: var(--font-main-color);
+    }
+
+    .thanks span {
+        font-size: 1.2rem;
+        color: var(--font-main-color);
+    }
+
+    /*LOCATION PAGE*/
+    .locations {
+        display: flex;
+        flex-direction: column;
+        place-items: center;
+        margin: 0 1rem;
+        gap: 1rem;
+    }
+
+    .filter button {
+        background-color: var(--main-color);
+        border: none;
+        border-radius: 25px;
+        color: var(--font-main-color);
+        font-size: 1.2rem;
+        padding: 0.5rem 1rem;
+    }
+
+    /*The style of the button can be found with the style for the appointment button*/
+
+    .cards {
+        align-self: stretch;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1rem;
+    }
+
+    .location {
+        background-color: var(--main-color);
+        padding: 1rem;
+        border-radius: 25px 10px;
+        color: var(--font-main-color);
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .location p, .location span, .location li {
+        font-size: 1.3rem;
+    }
+
+    .location span {
+        color: var( --fourth-main-color);
+    }
+
+    .location h2 {
+        color: var(--third-main-color);
+        text-align: center;
+        font-size: 1.7rem;
+    }
+
+    .days {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .locationDial {
+        margin: auto;
+        background-color: var(--third-main-color);
+    }
+
+    .dialHead {
+        padding: 1rem;
+        display: grid;
+        grid-template-columns: auto 44px;
+        width: 100%;
+        gap: 1rem;
+        border-bottom: 3px solid var(--font-main-color);
+    }
+
+    .dialInfo{
+        display: flex;
+        flex-direction: column;
+        margin: 1rem;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .dialInfo span {
+        font-size: 1.3rem;
+    }
+
 }

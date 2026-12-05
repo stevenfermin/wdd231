@@ -1,0 +1,139 @@
+{
+  "clinics": [
+    {
+      "id": 1,
+      "region": "Vancouver",
+      "name": "Pacific Harbour Health Clinic",
+      "address": "1140 W Georgia St, Suite 210, Vancouver, BC V6E 4H1, Canada",
+      "open_hours": "8:00 AM - 6:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(604) 555-0142"
+    },
+    {
+      "id": 2,
+      "region": "Vancouver",
+      "name": "Kitsilano Wellness Medical Centre",
+      "address": "2245 W 4th Ave, Vancouver, BC V6K 1N9, Canada",
+      "open_hours": "9:00 AM - 5:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "phone_number": "(778) 555-0198"
+    },
+    {
+      "id": 3,
+      "region": "Vancouver",
+      "name": "Mount Pleasant Family Care",
+      "address": "2890 Main St, Vancouver, BC V5T 3G2, Canada",
+      "open_hours": "8:30 AM - 7:00 PM",
+      "days_opened": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "phone_number": "(604) 555-0176"
+    },
+    {
+      "id": 4,
+      "region": "Vancouver",
+      "name": "False Creek Urgent & Primary Clinic",
+      "address": "1650 W 2nd Ave, Suite 105, Vancouver, BC V6J 1H4, Canada",
+      "open_hours": "8:00 AM - 8:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "phone_number": "(778) 555-0123"
+    },
+    {
+      "id": 5,
+      "region": "Oregon",
+      "name": "Willamette Valley Medical Group",
+      "address": "740 NW 23rd Ave, Portland, OR 97210",
+      "open_hours": "8:00 AM - 5:30 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(503) 555-0114"
+    },
+    {
+      "id": 6,
+      "region": "Oregon",
+      "name": "Cascadia Community Health Clinic",
+      "address": "1420 Willamette St, Suite 300, Eugene, OR 97401",
+      "open_hours": "8:30 AM - 5:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(541) 555-0189"
+    },
+    {
+      "id": 7,
+      "region": "Oregon",
+      "name": "Deschutes River Care Center",
+      "address": "520 NW Bond St, Bend, OR 97703",
+      "open_hours": "9:00 AM - 6:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+      "phone_number": "(541) 555-0167"
+    },
+    {
+      "id": 8,
+      "region": "Oregon",
+      "name": "Rose City Express Clinic",
+      "address": "3410 SE Hawthorne Blvd, Portland, OR 97214",
+      "open_hours": "8:00 AM - 7:30 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "phone_number": "(503) 555-0155"
+    },
+    {
+      "id": 9,
+      "region": "Massachusetts",
+      "name": "Beacon Hill Primary Health",
+      "address": "85 Cambridge St, Suite 4B, Boston, MA 02114",
+      "open_hours": "7:30 AM - 6:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(617) 555-0131"
+    },
+    {
+      "id": 10,
+      "region": "Massachusetts",
+      "name": "Charles River Medical Associates",
+      "address": "490 Massachusetts Ave, Cambridge, MA 02139",
+      "open_hours": "8:00 AM - 5:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(617) 555-0192"
+    },
+    {
+      "id": 11,
+      "region": "Massachusetts",
+      "name": "Quinsigamond Family Clinic",
+      "address": "215 Shrewsbury St, Worcester, MA 01604",
+      "open_hours": "8:30 AM - 6:30 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday"],
+      "phone_number": "(508) 555-0148"
+    },
+    {
+      "id": 12,
+      "region": "Massachusetts",
+      "name": "Pioneer Valley Walk-In Care",
+      "address": "1380 Main St, Suite 120, Springfield, MA 01103",
+      "open_hours": "9:00 AM - 7:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "phone_number": "(413) 555-0170"
+    },
+    {
+      "id": 13,
+      "region": "Utah",
+      "name": "Wasatch Front Health Clinic",
+      "address": "320 E 400 S, Suite 200, Salt Lake City, UT 84111",
+      "open_hours": "8:00 AM - 6:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "phone_number": "(801) 555-0163"
+    },
+    {
+      "id": 14,
+      "region": "Utah",
+      "name": "Timpanogos Medical Center",
+      "address": "640 N University Ave, Provo, UT 84601",
+      "open_hours": "8:30 AM - 5:30 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "phone_number": "(385) 555-0184"
+    },
+    {
+      "id": 15,
+      "region": "Utah",
+      "name": "Red Rock Urgent & Family Care",
+      "address": "115 E St George Blvd, St. George, UT 84770",
+      "open_hours": "8:00 AM - 8:00 PM",
+      "days_opened": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "phone_number": "(435) 555-0129"
+    }
+  ]
+}
