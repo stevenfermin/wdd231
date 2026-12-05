@@ -6,7 +6,7 @@
         padding: 1rem;
         align-items: center;
     }
-    .nav h1 {
+    .nav p {
         margin-left: 0.5rem;
     }
 
@@ -99,7 +99,7 @@
         left: 25%;
     }
 
-    .hero-content h2 {
+    .hero-content h1 {
         color: white;
         font-size: 3rem;
         text-shadow: 2px 2px #000000;
