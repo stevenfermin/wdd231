@@ -1,5 +1,15 @@
 import { getClinics } from "./clinics.mjs";
 
+const navBtn = document.querySelector("#display");
+const mobileNav = document.querySelector("#mobile")
+
+if (navBtn && mobileNav) {
+        navBtn.addEventListener("click", () => {
+        mobileNav.classList.toggle("open");
+    })
+}
+
+
 const allNavLinks = document.querySelectorAll(".link a");
 
 const currentPage = window.location.href.split("/").pop() || "index.html";

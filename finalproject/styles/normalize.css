@@ -5,13 +5,18 @@
     --required-invalid: rgb(255,0,0);
     --required-valid: rgb(0,200,0);
     --third-main-color: #b9f9c5;
-    --fourth-main-color: #f9f0b9;
+    --fourth-main-color: #f9f0b9;  
+    --backdrop: rgba(0,0,0,0.7);
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+main {
+    min-width: 55rem;
 }
 
 header {
@@ -24,9 +29,14 @@ header {
 }
 
 footer {
+    min-width: 55rem;
     margin-top: 1rem;
     background-color: var(--main-color);
     color: var(--font-main-color);
     text-align: center;
     padding: 1rem 0;
+}
+
+.display {
+    display: none;
 }

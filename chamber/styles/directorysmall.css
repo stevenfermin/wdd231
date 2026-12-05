@@ -434,6 +434,10 @@ textarea {
     padding: 1rem;
 }
 
+.dialHead::backdrop {
+    background: rgba(162, 59, 59, 0);
+}
+
 .benefits{
     padding: 1rem;
 }
