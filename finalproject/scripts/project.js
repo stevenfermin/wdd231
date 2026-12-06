@@ -62,7 +62,7 @@ let allClinic = [];
 
 if (divLocations) {
     async function fillClinics() {
-        const clinicArray = await getClinics(clinics)
+        const clinicArray = await getClinics(clniics)
         allClinic = clinicArray;
         displayLocations(allClinic);
     }

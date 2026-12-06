@@ -40,3 +40,8 @@ footer {
 .display {
     display: none;
 }
+
+footer a {
+    text-decoration: none;
+    color: var(--fourth-main-color);
+}
